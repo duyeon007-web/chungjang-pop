@@ -1,0 +1,16 @@
+{
+  "name": "충장팝",
+  "short_name": "충장팝",
+  "description": "충장로 빈 상가에 팝업을 열어요",
+  "lang": "ko",
+  "start_url": "./index.html#/street",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFFFFF",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>충장팝</title>
+  <meta name="description" content="충장로 빈 상가에 팝업을 열어요">
+  <meta name="theme-color" content="#FFFFFF">
+
+  <!-- 홈 화면에 추가했을 때 앱처럼 보이게 하는 설정 -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="충장팝">
+
+  <!-- 설치 없이 링크로 빌려 쓰는 도구들 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+  <link rel="stylesheet" href="css/style.css">
+  <style>@media (max-width: 519px) { .phone { margin-top: 34px; height: calc(100dvh - 34px); } }</style>
+</head>
+<body>
+  <!-- 비교용 이전 버전 표시 -->
+  <div style="position:fixed;top:0;left:0;right:0;z-index:2000;background:#191F28;color:#fff;font:600 13px/1.4 Pretendard,sans-serif;text-align:center;padding:8px 12px">이전 버전 v2 · 12/3 역할별 화면  · <a href="../../" style="color:#FF8A80;text-decoration:underline">최신 버전 보기</a></div>
+  <div class="phone" id="phone">
+    <main class="view" id="view"></main>
+
+    <!-- 아래 탭 메뉴: 고른 역할에 따라 js/app.js 가 채워요 -->
+    <nav class="tabbar" id="tabbar"></nav>
+
+    <div class="toast" id="toast"></div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+
+  <script src="js/icons.js"></script>
+  <script src="js/data.js"></script>
+  <!-- app.js 가 화면 목록(SCREENS)을 만들어서, 화면 파일들보다 먼저 불러와야 해요 -->
+  <script src="js/app.js"></script>
+  <script src="js/screens/start.js"></script>
+  <script src="js/screens/street.js"></script>
+  <script src="js/screens/report.js"></script>
+  <script src="js/screens/match.js"></script>
+  <script src="js/screens/perf.js"></script>
+  <script src="js/screens/promo.js"></script>
+  <script src="js/screens/apply.js"></script>
+  <script src="js/screens/mypop.js"></script>
+  <script src="js/screens/myshop.js"></script>
+</body>
+</html>
