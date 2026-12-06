@@ -1,4 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="112" fill="#F04438"/>
-  <text x="256" y="330" text-anchor="middle" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="260" font-weight="800" fill="#FFFFFF">팝</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs><clipPath id="roof"><polygon points="512,374 648,465 648,1024 376,1024 376,465"/></clipPath></defs>
+  <rect width="1024" height="1024" rx="224" fill="#F04438"/>
+  <polygon points="512,267 668,437 668,455 512,351 356,455 356,437" fill="#F5A920"/>
+  <g clip-path="url(#roof)" fill="#FFFFFF">
+    <rect x="376" y="374" width="272" height="116"/>
+    <circle cx="512" cy="490" r="136"/>
+    <path d="M376 374H442V743A14 14 0 0 1 428 757H390A14 14 0 0 1 376 743Z"/>
+  </g>
+  <circle cx="512" cy="491" r="69" fill="#F04438"/>
+  <rect x="442" y="491" width="70" height="69" fill="#F04438"/>
 </svg>
