@@ -1,6 +1,6 @@
 ﻿// 홈 화면에 추가한 앱이 인터넷이 약할 때도 열리게 해주는 도우미
 // 앱 파일을 바꾸면 아래 버전 숫자를 하나 올려주세요 (예: v2 → v3)
-const CACHE = 'chungjang-pop-v8';
+const CACHE = 'chungjang-pop-v9';
 const FILES = [
   './', './index.html', './css/style.css',
   './js/icons.js', './js/data.js', './js/logos.js', './js/app.js', './js/place.js',

@@ -68,7 +68,7 @@ SCREENS.report = {
         // 공실 현황 (실제 통계: 출처는 data.js 의 FACTS 주석)
         '<div class="section"><div class="card">' +
           '<div class="label">충장로·금남로 중대형 상가 공실률</div>' +
-          '<div class="big" style="margin-top:6px">' + FACTS.vacancyMidLarge + '<small>%</small></div>' +
+          '<div class="big" style="margin-top:6px">' + FACTS.vacancyMidLarge.toFixed(1) + '<small>%</small></div>' +
           '<div class="card-sub">네 곳 중 한 곳이 비어 있어요. 좋은 자리를 고를 수 있어요.</div>' +
         '</div></div>' +
 
